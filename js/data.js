@@ -22,7 +22,7 @@ export const works = [
 
 export const history = [
   { date: "2023.04", text: "中央大学 文学部 英文学科 入学" },
-  { date: "2026.04 - 12", text: "AWS上位資格・基本情報技術者試験を取得、個人開発を開始" },
+  { date: "2026.04 - 12", text: "個人開発を開始" },
   { date: "2027.03", text: "中央大学 文学部 英文学科 卒業見込み" },
 ];
 
