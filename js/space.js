@@ -14,7 +14,7 @@ const UP = new THREE.Vector3(0, 1, 0);
 const BODIES = {
   earth: { pos: new THREE.Vector3(0, 0, 0), r: 1, elev: 0.16 },
   mars: { pos: new THREE.Vector3(60, 0, -30), r: 0.53, elev: 0.16 },
-  saturn: { pos: new THREE.Vector3(-70, 5, -90), r: 5, elev: 0.36 },
+  saturn: { pos: new THREE.Vector3(90, 5, 110), r: 5, elev: 0.36 },
 };
 
 // dist = camera distance in body radii-ish world units, sx = how far the body sits to the right
